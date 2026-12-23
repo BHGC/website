@@ -1,7 +1,3 @@
-<%
-country <- "USA"
-tag <- c("OwensValley" = "Owens Valley")
-%>
-# Flying Sites - <%= tag %>
+# Flying Sites - Owens Valley
 
-<%@include file="content/sites/incl/index.md.rsp"%>
+{% siteList country="USA", tag="OwensValley" %}

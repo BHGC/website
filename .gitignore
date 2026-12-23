@@ -5,3 +5,5 @@ html
 .ssh
 secrets.tar
 .Rdump
+node_modules
+_site

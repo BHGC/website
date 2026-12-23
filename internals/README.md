@@ -32,7 +32,7 @@ https://bhgc.org/mailman/, are redirected to https://www.bhgc.org by:
 ```
 RewriteEngine On
 RewriteCond %{REQUEST_URI} !^/mailman/
-RewriteRule ^(.*)$ http://www.bhgc.org/$1 [R=302,L]
+RewriteRule ^(.*)$ https://www.bhgc.org/$1 [R=302,L]
 ```
 
 See `internals/a2hosting.com/bhgc.org/.htaccess` for all details.

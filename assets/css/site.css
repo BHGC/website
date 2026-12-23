@@ -1,0 +1,27 @@
+/* Keep every page within the width of a phone screen */
+
+/* The front-page announcement panels are styled as buttons, which do not wrap */
+.container .btn {
+  white-space: normal;
+  max-width: 100%;
+}
+
+/* Long link texts, e.g. bare URLs on the Sites pages */
+.container {
+  overflow-wrap: anywhere;
+}
+
+/* The embedded sign-up form */
+.container iframe {
+  max-width: 100%;
+}
+
+/* The footer's negative side margins would otherwise add 20px to the width */
+@media (max-width: 767px) {
+  #footer {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

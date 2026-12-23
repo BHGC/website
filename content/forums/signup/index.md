@@ -34,7 +34,4 @@ iframe {
 }
 </style>
 
-<%
-form_url <- "https://docs.google.com/spreadsheet/embeddedform?formkey=dHNrVzQ3Q0tWNGtua0dDZkRsWUVnY3c6MA"
-%>
-<iframe src="<%=form_url%>" height="639">Loading form...</iframe>
+<iframe src="https://docs.google.com/spreadsheet/embeddedform?formkey=dHNrVzQ3Q0tWNGtua0dDZkRsWUVnY3c6MA" height="639">Loading form...</iframe>

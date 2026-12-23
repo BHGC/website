@@ -1,7 +1,3 @@
-<%
-country <- "USA"
-tag <- c("SonoraPass-Mono-Mammoth" = "Sonora Pass-Mono-Mammoth")
-%>
-# Flying Sites - <%= tag %>
+# Flying Sites - Sonora Pass-Mono-Mammoth
 
-<%@include file="content/sites/incl/index.md.rsp"%>
+{% siteList country="USA", tag="SonoraPass-Mono-Mammoth" %}

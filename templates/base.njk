@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Henrik Bengtsson">
+  {%- set title = content | pageTitle %}
+  <title>BHGC{% if title and page.url != "/" %}: {{ title }}{% endif %}</title>
+  <link rel="shortcut icon" href="{{ root }}assets/ico/favicon.ico">
+  <link rel="manifest" href="{{ root }}manifest.webmanifest">
+  <link rel="apple-touch-icon" href="{{ root }}assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#f8f8f8">
+  <meta name="apple-mobile-web-app-title" content="BHGC">
+  <link href="{{ root }}assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="{{ root }}assets/css/navbar-fixed-top.css" rel="stylesheet">
+  <link href="{{ root }}assets/css/navbar-sticky-bottom.css" rel="stylesheet">
+  <link href="{{ root }}assets/css/site.css" rel="stylesheet">
+</head>
+<body{% if favicons == false %} data-favicons="false"{% endif %}{% if eleventy.env.runMode == "build" %} data-offline{% endif %}>
+<nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="{{ root }}index.html" title="Berkeley Hang Gliding Club">BHGC</a>
+    </div>
+
+    <div class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li><a href="{{ root }}sites/index.html">Sites</a></li>
+        <li><a href="{{ root }}live/index.html">Live</a></li>
+        <li><a href="{{ root }}forums/index.html">Forums</a></li>
+        <li><a href="{{ root }}db/index.html">Databases</a></li>
+        <li><a href="{{ root }}miscellaneous/index.html">Miscellaneous</a></li>
+        <li><a href="{{ root }}join/index.html">Join</a></li>
+        <li><a href="{{ root }}about/index.html">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="wrap">
+
+<div class="container">
+{% if page.url == "/" %}
+  <div class="jumbotron">
+    <div class="media">
+      <a class="pull-left" href="#">
+        <img src="assets/images/LZGliderFortIndep.JPG"
+             class="img-rounded"
+             style="height: 200px; margin-right: 40px; margin-bottom: 20px"
+             alt="Hang glider in LZ">
+      </a>
+      <h2>Berkeley Hang Gliding Club (BHGC)</h2>
+      {{ content | safe }}
+    </div>
+  </div>
+
+  {% if settings.announcement %}{% include "announcements/" + settings.announcement + ".html" %}{% endif %}
+
+  <br>
+
+ 
+  <div style="text-align: center;">
+    <a href="{{ root }}sites/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-send"></span>
+      <div>Flying sites</div>
+    </a>
+    <a href="{{ root }}live/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-map-marker"></span>
+      <div>Live</div>
+    </a>
+    <a href="{{ root }}forums/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-comment"></span>
+      <div>Forums</div>
+    </a>
+    <a href="{{ root }}db/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-wrench"></span>
+      <div>Databases</div>
+    </a>
+    <a href="{{ root }}miscellaneous/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-paperclip"></span>
+      <div>Miscellaneous</div>
+    </a>
+    <a href="{{ root }}join/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-heart-empty"></span>
+      <div>Join</div>
+    </a>
+    <a href="{{ root }}about/index.html" class="btn btn-default btn-lg" style="width: 7.5em; margin: 0.3ex 0.1ex 0.3ex 0.1ex; padding: 0.6ex 0.2ex; text-align: center;">
+      <span class="glyphicon glyphicon-info-sign"></span>
+      <div>About</div>
+    </a>
+  </div>
+{% else %}
+  {{ content | safe }}
+{% endif %}
+</div>
+
+  <div id="push"></div>
+</div>
+
+<div id="footer">
+  <div class="container">
+    <p class="muted credit" style="font-size: small;">
+     &#169; Berkeley Hang Gliding Club, Berkeley, CA
+     <a href="https://github.com/BHGC/website/tree/master/content/{{ editFile or (page.inputPath | replace("./content/", "")) }}" id="edit"
+     target="_blank"><span class="glyphicon glyphicon-edit"
+     style="float: right;" title="Contribute / Edit"></span></a>
+    </p>
+  </div>
+</div>
+  <script src="{{ root }}assets/js/site.js"></script>
+</body>
+</html>

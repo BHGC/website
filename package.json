@@ -1,0 +1,19 @@
+{
+  "name": "bhgc-website",
+  "private": true,
+  "type": "module",
+  "description": "The website of the Berkeley Hang Gliding Club",
+  "license": "LGPL-2.1-or-later",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "node -e \"fs.rmSync('_site', { recursive: true, force: true })\" && eleventy",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "markdown-it": "^15.2.1"
+  }
+}

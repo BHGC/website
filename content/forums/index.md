@@ -2,7 +2,7 @@
 
 ## Mailing lists
 
-<%-- ALERT (CALL FOR HELP) --%>
+{# ALERT (CALL FOR HELP) #}
 <div class="alert alert-warning" role="alert">
 1. Sorry, these mailing lists are for <strong>club members only</strong>.</br>
 2. <strong>New students, please don't subscribe yourself</strong> - we will add you to the lists.</br>

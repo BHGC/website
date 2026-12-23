@@ -1,8 +1,3 @@
-<%
-country <- "Mexico"
-tag <- country
-names(tag) <- country
-%>
-# Flying Sites - <%= tag %>
+# Flying Sites - Mexico
 
-<%@include file="content/sites/incl/index.md.rsp"%>
+{% siteList country="Mexico", tag="Mexico" %}

@@ -1,7 +1,3 @@
-<%
-country <- "USA"
-tag <- c("Lakeview" = "Lakeview")>
-%>
-# Flying Sites - <%= tag %>
+# Flying Sites - Lakeview
 
-<%@include file="content/sites/incl/index.md.rsp"%>
+{% siteList country="USA", tag="Lakeview" %}

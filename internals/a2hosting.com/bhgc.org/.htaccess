@@ -42,5 +42,5 @@ DirectoryIndex index.html
 
   RewriteEngine On
   RewriteCond %{REQUEST_URI} !^/mailman/
-  RewriteRule ^(.*)$ http://www.bhgc.org/$1 [R=302,L]
+  RewriteRule ^(.*)$ https://www.bhgc.org/$1 [R=302,L]
 </IfModule>
