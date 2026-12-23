@@ -1,8 +1,4 @@
-<%
-country <- "USA"
-tag <- c("LakeTahoe-RenoArea" = "Lake Tahoe-Reno Area")
-%>
-# Flying Sites - <%= tag %>
+# Flying Sites - Lake Tahoe-Reno Area
 
 
-<%@include file="content/sites/incl/index.md.rsp"%>
+{% siteList country="USA", tag="LakeTahoe-RenoArea" %}

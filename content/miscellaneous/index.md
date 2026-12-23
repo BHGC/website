@@ -2,9 +2,9 @@
 
 ## Recipes
 
-* [Smitty Sauce Recipe](<%=pathToRoot%>miscellaneous/recipe-smittysauce/index.html)
-* [Goat Recipe](<%=pathToRoot%>miscellaneous/recipe-goat/index.html)
-* [Cocktails](<%=pathToRoot%>miscellaneous/recipe-cocktails/index.html)
+* [Smitty Sauce Recipe]({{ root }}miscellaneous/recipe-smittysauce/index.html)
+* [Goat Recipe]({{ root }}miscellaneous/recipe-goat/index.html)
+* [Cocktails]({{ root }}miscellaneous/recipe-cocktails/index.html)
 
 ## Offline references
 

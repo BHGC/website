@@ -1,7 +1,3 @@
-<%
-country <- "USA"
-tag <- c("BayArea" = "Bay Area")
-%>
-# Flying Sites - <%= tag %>
+# Flying Sites - Bay Area
 
-<%@include file="content/sites/incl/index.md.rsp"%>
+{% siteList country="USA", tag="BayArea" %}

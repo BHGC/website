@@ -1,25 +1,25 @@
-<%
-country <- "USA"
-%>
-# Flying Sites - <%= country %>
+---
+editFile: sites/sites.dcf
+---
+# Flying Sites - USA
 
 See also:
 
-* [Flying Sites - Bay Area](<%=pathToRoot%>sites/bayarea/index.html)
-  - [Flying Sites - Mt Tamalpais](<%=pathToRoot%>sites/tam/index.html)
-* [Flying Sites - Lake Tahoe-Reno Area](<%=pathToRoot%>sites/laketahoe-renoarea/index.html)
-* [Flying Sites - Lakeview](<%=pathToRoot%>sites/lakeview/index.html)
-* [Flying Sites - Mendocino](<%=pathToRoot%>sites/mendocino/index.html)
-* [Flying Sites - Owens Valley](<%=pathToRoot%>sites/owensvalley/index.html)
-* [Flying Sites - Sierra Nevada](<%=pathToRoot%>sites/sierranevada/index.html)
-* [Flying Sites - Sonora Pass-Mono-Mammoth](<%=pathToRoot%>sites/sonorapass-mono-mammoth/index.html)
-* [Flying Sites - Southern California](<%=pathToRoot%>sites/socal/index.html)
-* [Flying Sites - Mexico](<%=pathToRoot%>sites/mexico/index.html)
-* [Flying Sites - Sweden](<%=pathToRoot%>sites/sweden/index.html)
-* [Flying Sites - The Alps](<%=pathToRoot%>sites/alps/index.html)
+* [Flying Sites - Bay Area]({{ root }}sites/bayarea/index.html)
+  - [Flying Sites - Mt Tamalpais]({{ root }}sites/tam/index.html)
+* [Flying Sites - Lake Tahoe-Reno Area]({{ root }}sites/laketahoe-renoarea/index.html)
+* [Flying Sites - Lakeview]({{ root }}sites/lakeview/index.html)
+* [Flying Sites - Mendocino]({{ root }}sites/mendocino/index.html)
+* [Flying Sites - Owens Valley]({{ root }}sites/owensvalley/index.html)
+* [Flying Sites - Sierra Nevada]({{ root }}sites/sierranevada/index.html)
+* [Flying Sites - Sonora Pass-Mono-Mammoth]({{ root }}sites/sonorapass-mono-mammoth/index.html)
+* [Flying Sites - Southern California]({{ root }}sites/socal/index.html)
+* [Flying Sites - Mexico]({{ root }}sites/mexico/index.html)
+* [Flying Sites - Sweden]({{ root }}sites/sweden/index.html)
+* [Flying Sites - The Alps]({{ root }}sites/alps/index.html)
 
 
-<%-- ALERT (CALL FOR HELP) --%>
+{# ALERT (CALL FOR HELP) #}
 <div class="alert alert-warning" role="alert">
 Several of the below sites lack information on for instance launch
 coordinates, which in turn are used to generate the "Weather:" links.
@@ -45,8 +45,7 @@ the underlying database (and all other pages) directly in the browser.
    - [National Wildfire Coordinating Group](https://maps.nwcg.gov/sa/#/%3F/%3F/37.9484/-123.0715/7)
 
 
-<%-------------------------------------------------------------------
+{#
  SITES
- -------------------------------------------------------------------%>
-<% tag <- NULL %>
-<%@include file="content/sites/incl/index.md.rsp"%>
+ #}
+{% siteList country="USA" %}

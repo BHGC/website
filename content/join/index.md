@@ -1,9 +1,9 @@
+---
+favicons: false
+---
 # Join the club <span class="glyphicon glyphicon-heart" aria-hidden="true"></span>
 
-<%
-phase <- c("open", "closing", "closed")[2]
-%>
-<% if (phase == "open") { %>
+{% if settings.joinPhase == "open" %}
 
 If you want to **learn to hang glide this academic year (2026/2027)**, here are the dates for our intro events:
 
@@ -17,7 +17,7 @@ If you want to **learn to hang glide this academic year (2026/2027)**, here are 
 <small>
 <em>Last updated: August 21, 2026</em>
 </small>
-<% } else if (phase == "closing") { %>
+{% elif settings.joinPhase == "closing" %}
 
 **Mandatory** for students who get in:
 
@@ -30,26 +30,26 @@ If you want to **learn to hang glide this academic year (2026/2027)**, here are 
 We thank everyone who came to the signup meeting.
 As of September 17, 2026, we have selected new students using a lottery
 system.
-<%-- Students who were selected have already been informed.
+{# Students who were selected have already been informed.
 As usual there was some turnover early on and a few people on the waitlist
 got in this way.  Unfortunately, no more people will be able to
-join from now on. --%>
+join from now on. #}
 
 Those who were not lucky at the lottery had the option to sign up to
 be on the waitlist in case any students drop out.
 
-<%--
+{#
 There is usually some turnover early on.
 To get in from this waitlist, make sure to attend the ground school
 (see [front page]).
---%>
+#}
 
-<% } else if (phase == "closed") { %>
+{% elif settings.joinPhase == "closed" %}
 
 ## Next chance to join the club is Wed, Sept 16, 2026, time/location TBD
 
 Signups happen once a year and only in person.
-<%-- Signup happens once a year, typically in mid/late September (after the Labor Day weekend), and only in person. Dates will be posted once finalized, typically late Aug. --%>
+{# Signup happens once a year, typically in mid/late September (after the Labor Day weekend), and only in person. Dates will be posted once finalized, typically late Aug. #}
 
 As a rough guide, see previous years below (note that the Spring 2018
 lesson set was an exception). See also the [About] page.
@@ -58,7 +58,7 @@ lesson set was an exception). See also the [About] page.
 <small>
 <em>Last updated: July 20, 2026</em>
 </small>
-<% } %>
+{% endif %}
 
 
 
@@ -208,11 +208,9 @@ popularity there is likely going to be a lottery - you'll know when you
 walk home). Where:102 Wurster, UC Berkeley campus.
 
 
-[front page]: <%=pathToRoot%>
-[Home]: <%=pathToRoot%>
-[About]: <%=pathToRoot%>about/
+[front page]: {{ root }}
+[Home]: {{ root }}
+[About]: {{ root }}about/
 [240 Mulford Hall, UC Berkeley]: https://goo.gl/X5KhpN
 [Sather Gate]: https://goo.gl/tzjrd3
 
-<%-- Don't add favicons to link on this page --%>
-<%@logical favicons="false"%>
