@@ -2,16 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Henrik Bengtsson">
+  <title>BHGC: Flying Sites - Southern California</title>
   <link rel="shortcut icon" href="../../assets/ico/favicon.ico">
-  <title title="Berkeley Hang Gliding Club: Flying Sites -">BHGC: Flying Sites -</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#f8f8f8">
+  <meta name="apple-mobile-web-app-title" content="BHGC">
   <link href="../../assets/css/bootstrap.min.css" rel="stylesheet">
   <link href="../../assets/css/navbar-fixed-top.css" rel="stylesheet">
   <link href="../../assets/css/navbar-sticky-bottom.css" rel="stylesheet">
+  <link href="../../assets/css/site.css" rel="stylesheet">
 </head>
-<body>
+<body data-offline>
 <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
   <div class="container-fluid">
     <div class="navbar-header">
@@ -41,7 +45,8 @@
 <div id="wrap">
 
 <div class="container">
-<h1 id="flying-sites-southern-california">Flying Sites - Southern California</h1>
+
+  <h1 id="flying-sites-southern-california">Flying Sites - Southern California</h1>
 <h2 id="site_bates-bluff-carpinteria-ca-usa">Bates Bluff, Carpinteria, CA, USA <a href="#site_bates-bluff-carpinteria-ca-usa">#</a></h2>
 <ul>
 <li>Launch: top: <a href="https://maps.google.com/maps/preview?t=h&amp;q=34.3817,-119.4844">(34.3817,-119.4844)</a> @ 46m = 150ft MSL <a href="https://www.opentopomap.org/#marker=16/34.38174/-119.48445">topo</a> <a href="https://earth.google.com/web/@34.3817,-119.4844,45.72a,1045.72d,30y,360h,60t,0r/data=KAI">3D</a></li>
@@ -140,7 +145,7 @@
 <h2 id="site_horse-canyon-san-diego-ca-usa">Horse Canyon, San Diego, CA, USA <a href="#site_horse-canyon-san-diego-ca-usa">#</a></h2>
 <ul>
 <li>Launch: <a href="https://maps.google.com/maps/preview?t=h&amp;q=32.7747,-116.4767">(32.7747,-116.4767)</a> @ 1341m = 4400ft MSL <a href="https://www.opentopomap.org/#marker=16/32.77469/-116.47665">topo</a> <a href="https://earth.google.com/web/@32.7747,-116.4767,1341.12a,2341.12d,30y,360h,60t,0r/data=KAI">3D</a></li>
-<li>LZ: <a href="https://maps.google.com/maps/preview?t=h&amp;q=32.7605,-116.4811">(32.7605,-116.4811)</a> @ 1006m = 3300ft MSL <a href="https://www.opentopomap.org/#marker=16/32.76051/-116.48106">topo</a> <a href="https://earth.google.com/web/@32.7605,-116.4811,1005.84a,2005.84d,30y,360h,60t,0r/data=KAI">3D</a></li>
+<li>LZ: <a href="https://maps.google.com/maps/preview?t=h&amp;q=32.7605,-116.4811">(32.7605,-116.4811)</a> @ 1006m = 3300ft MSL <a href="https://www.opentopomap.org/#marker=16/32.76051/-116.48107">topo</a> <a href="https://earth.google.com/web/@32.7605,-116.4811,1005.84a,2005.84d,30y,360h,60t,0r/data=KAI">3D</a></li>
 <li>Weather at launch: <a href="https://forecast.weather.gov/MapClick.php?lat=32.774686&amp;lon=-116.476652&amp;site=rev&amp;unit=0&amp;lg=en&amp;FcstType=text">current conditions + 5-day forecast, forecast area</a>,
 <a href="https://forecast.weather.gov/MapClick.php?w0=t&amp;w1=td&amp;w2=wc&amp;w3=sfcwind&amp;w3u=1&amp;w4=sky&amp;w5=pop&amp;w6=rh&amp;w7=thunder&amp;w8=rain&amp;w9=snow&amp;w10=fzg&amp;w11=sleet&amp;Submit=Submit&amp;FcstType=graphical&amp;site=mtr&amp;unit=0&amp;dd=0&amp;bw=0&amp;textField1=32.774686&amp;textField2=-116.476652&amp;AheadHour=0">now</a>,
 <a href="https://forecast.weather.gov/MapClick.php?w0=t&amp;w1=td&amp;w2=wc&amp;w3=sfcwind&amp;w3u=1&amp;w4=sky&amp;w5=pop&amp;w6=rh&amp;w7=thunder&amp;w8=rain&amp;w9=snow&amp;w10=fzg&amp;w11=sleet&amp;Submit=Submit&amp;FcstType=graphical&amp;site=mtr&amp;unit=0&amp;dd=0&amp;bw=0&amp;textField1=32.774686&amp;textField2=-116.476652&amp;AheadHour=12">12h</a>,
@@ -196,7 +201,7 @@
 </ul>
 </li>
 <li>Live weather:</li>
-<li>Webcams: <a href="https://crestlinesoaring.org/webcams/">Overview Page</a>, <a href="http://162.218.153.210:8190/viewer/live/index.html?lang=en">Crestline c(360)</a></li>
+<li>Webcams: <a href="https://crestlinesoaring.org/webcams/">Overview Page</a>, <a href="http://162.218.153.210:8190/viewer/live/index.html?lang=en">Crestline (360)</a></li>
 <li>Soundings:</li>
 <li>WindTalker:</li>
 <li>Aeronautical chart: <a href="https://skyvector.com/?ll=34.199800,-117.317000&amp;chart=301&amp;zoom=3">SkyVector</a></li>
@@ -302,11 +307,12 @@ The National Weather Service generates forcasts for a large number of
 retangular-shaped "forecast areas" place in a grid all over the US.
 The size of these areas is 2.5-by-2.5 km.
 </div>
+
+
 </div>
 
   <div id="push"></div>
 </div>
-
 
 <div id="footer">
   <div class="container">
@@ -318,27 +324,6 @@ The size of these areas is 2.5-by-2.5 km.
     </p>
   </div>
 </div>
-  <script src="../../assets/js/jquery.min.js"></script>
-  <script src="../../assets/js/bootstrap.min.js"></script>
-  <script>
-    $("a[href^='http']:not([href*='bhgc.org']):not([id*='edit'])").each(function() {
-      $(this).css({
-        "background": "url(https://www.google.com/s2/favicons?domain=" +
-                       this.href + ") left center no-repeat",
-        "background-size": "16px",
-        "padding-left": "20px"
-      });
-    });
-  </script>
-  <script>
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-  
-    ga('create', 'UA-15596268-1', 'auto');
-    ga('send', 'pageview');
-  
-  </script>
+  <script src="../../assets/js/site.js"></script>
 </body>
 </html>
