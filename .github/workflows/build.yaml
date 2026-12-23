@@ -21,23 +21,43 @@ jobs:
       - run: npm test
       - run: npm run build
       - if: github.ref == 'refs/heads/master'
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
+          name: site
           path: _site
+          if-no-files-found: error
 
-  deploy:
+  # Publish by committing the built site to the gh-pages branch
+  publish:
     if: github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
-      pages: write
-      id-token: write
+      contents: write
     concurrency:
-      group: pages
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      group: publish
     steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: ${{ runner.temp }}/site
+      - name: Replace the content of gh-pages with the new site
+        run: |
+          # Remove the old files, except CNAME, which holds the domain name
+          git rm -rq -- . ':(exclude)CNAME'
+          cp -a "$RUNNER_TEMP/site/." .
+          # Serve the files as they are
+          touch .nojekyll
+          git add -Af .
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+          else
+            git config user.name "BHGC Website GHA Workflow Runner"
+            git config user.email "bhgc-github-actions-publish@bhgc.org"
+            git commit -qm "Publish ${GITHUB_SHA}"
+            git push
+          fi
