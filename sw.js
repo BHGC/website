@@ -1,5 +1,5 @@
 // Offline support.  VERSION and FILES are filled in by the build.
-const VERSION = "77053c91db0b5b07";
+const VERSION = "2aa0e4bdc36e3dfb";
 const FILES = [
  "about/index.html",
  "assets/css/bootstrap.min.css",
